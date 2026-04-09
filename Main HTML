@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robotics Team</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Your Robotics Team</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h2>Building the Future, One Robot at a Time</h2>
+        <p>Welcome to our robotics team website!</p>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We are a team of students passionate about robotics, engineering, and innovation.</p>
+    </section>
+
+    <section id="team">
+        <h2>Our Team</h2>
+        <p>Meet the members of our robotics team.</p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <p>Check out some of the robots and projects we've built.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: team@example.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Your Robotics Team</p>
+    </footer>
+
+</body>
+</html>
